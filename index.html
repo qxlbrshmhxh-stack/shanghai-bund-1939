@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Shanghai Bund 1939 | Spatial Methods Demo</title>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="series">SHANGHAI BUND 1939</p>
+      <h1>Spatial methods demo</h1>
+      <p>Explore building frontage, street alignment and block form in a synthetic district.</p>
+    </header>
+    <section class="workspace" aria-label="Interactive block study">
+      <div id="viewport">
+        <p id="status" role="status">Loading synthetic study…</p>
+        <div class="orientation" aria-hidden="true">N <span>↑</span></div>
+        <div id="view-name">Oblique overview</div>
+      </div>
+      <aside>
+        <h2>Views</h2>
+        <div class="views" aria-label="Camera views">
+          <button type="button" data-view="overview" aria-pressed="true">Overview</button>
+          <button type="button" data-view="plan" aria-pressed="false">Plan</button>
+          <button type="button" data-view="frontage" aria-pressed="false">Frontage</button>
+        </div>
+        <p class="help">Drag to orbit, right-drag to pan and scroll to zoom. Select a highlighted volume to inspect it.</p>
+        <h2>Building envelopes</h2>
+        <div id="building-list"></div>
+        <p id="selection" aria-live="polite">Select a building to see its dimensions.</p>
+        <dl class="legend">
+          <div><dt><i class="accent"></i>Study building</dt><dd>Selectable</dd></div>
+          <div><dt><i class="context"></i>Context massing</dt><dd>Illustrative</dd></div>
+          <div><dt><i class="street"></i>Frontage edge</dt><dd>Alignment guide</dd></div>
+        </dl>
+      </aside>
+    </section>
+    <footer>Synthetic geometry and dimensions. Coordinates are illustrative and use local ground metres.</footer>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.review/
+.env
+.env.*
+*.log
+*.pem
+*.key
+*.blend
+*.blend[0-9]
+research/
+references/
